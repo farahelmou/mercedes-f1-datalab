@@ -1,0 +1,14 @@
+project:
+  name: "mercedes-f1-datalab"
+  team: "Mercedes-AMG Petronas F1 Team"
+  season_default: 2024
+
+data:
+  raw_dir: "data/raw"
+  silver_dir: "data/silver"
+  gold_dir: "data/gold"
+
+cache:
+  enabled: true
+  dir: "data/cache"
+
